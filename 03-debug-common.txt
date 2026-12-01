@@ -22,6 +22,7 @@ CONFIG_KALLSYMS=y
 CONFIG_MULTIUSER=y
 CONFIG_FUTEX=y
 CONFIG_TTY=y
+CONFIG_HIGH_RES_TIMERS=y
 CONFIG_BINFMT_ELF=y
 CONFIG_BINFMT_SCRIPT=y
 CONFIG_SHMEM=y
@@ -72,6 +73,16 @@ CONFIG_DYNAMIC_DEBUG=y
 CONFIG_MAGIC_SYSRQ=y
 # Early console: diagnostics for silent boots.
 CONFIG_SERIAL_EARLYCON=y
+
+# --- dmesg level & format, OpenWrt-aligned ---
+# Pinned to the OpenWrt shipping posture.
+CONFIG_CONSOLE_LOGLEVEL_DEFAULT=7
+CONFIG_CONSOLE_LOGLEVEL_QUIET=4
+CONFIG_MESSAGE_LOGLEVEL_DEFAULT=4
+CONFIG_PRINTK_TIME=y
+# CONFIG_PRINTK_CALLER is not set
+# CONFIG_PRINTK_INDEX is not set
+# CONFIG_BOOT_PRINTK_DELAY is not set
 
 # --- perf events core ---
 # The per-arch PMU symbol (ARM_V7_PMU / ARM_PMUV3) stays in 04-debug-<arch>.
