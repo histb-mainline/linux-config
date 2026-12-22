@@ -12,10 +12,8 @@
 # below is dependency-blocked and the whole machine support silently
 # disappears (the line-by-line verification reports it as "not landed").
 CONFIG_ARCH_HISI=y
-# hi3716cv200-ar513w.dtb is built under the ARCH_HI3716CV200 gate (dts
-# Makefile); harmless for the Hi3798MV100 (it only affects the mach table and
-# which ar513w dtb gets built).
-CONFIG_ARCH_HI3716CV200=y
+# hi3716cv200-ar513w.dtb is built under the ARCH_HIX5HD2 gate
+CONFIG_ARCH_HIX5HD2=y
 
 # Clocks gate tick and console: without the CRG drivers the SP804 timers and
 # the PL011 UART get no clock and the kernel never reaches userspace.
